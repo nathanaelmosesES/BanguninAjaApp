@@ -102,7 +102,12 @@ export function SiteMap({ picked, sites, focus, onPick, onOpenSite }: SiteMapPro
       zoomControl: false,
       preferCanvas: true,
     })
-    new TileLayer(OSM_TILES, { maxZoom: MAX_TILE_ZOOM, attribution: OSM_ATTRIBUTION }).addTo(map)
+    // OSM tile policy requires a Referer; set the policy per tile so it never depends on the page header.
+    new TileLayer(OSM_TILES, {
+      maxZoom: MAX_TILE_ZOOM,
+      attribution: OSM_ATTRIBUTION,
+      referrerPolicy: 'strict-origin-when-cross-origin',
+    }).addTo(map)
     new Control.Zoom({ position: 'topright', zoomInTitle: 'Perbesar', zoomOutTitle: 'Perkecil' }).addTo(map)
     map.on('zoomend', () => setZoom(map.getZoom()))
     hasFramedSitesRef.current = false

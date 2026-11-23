@@ -1,21 +1,41 @@
+# syntax=docker/dockerfile:1.7
+
+# ---- build ----------------------------------------------------------------
 FROM golang:1.27.2 AS build
 
 WORKDIR /src
 
+# Dependencies first so this layer is cached until go.mod/go.sum change.
 COPY go.mod go.sum ./
-RUN go mod download
+RUN --mount=type=cache,target=/go/pkg/mod \
+    go mod download
 
 COPY . .
 
-RUN CGO_ENABLED=0 GOOS=linux go build -trimpath -ldflags="-s -w" -o /out/api ./cmd/api
-RUN CGO_ENABLED=0 GOOS=linux go build -trimpath -ldflags="-s -w" -o /out/migrate ./cmd/migrate
+# One-shot tools live next to the API: migrate and seed are run by compose,
+# seed-demo is opt-in (profile "demo"). The seed data is //go:embed-ed, so the
+# binaries are self-contained.
+RUN --mount=type=cache,target=/go/pkg/mod \
+    --mount=type=cache,target=/root/.cache/go-build \
+    set -eux; \
+    for cmd in api migrate seed seed-demo healthcheck; do \
+      CGO_ENABLED=0 GOOS=linux go build -trimpath -ldflags="-s -w" -o /out/$cmd ./cmd/$cmd; \
+    done
 
+# ---- runtime --------------------------------------------------------------
 FROM gcr.io/distroless/static-debian12:nonroot AS runtime
 
-COPY --from=build /out/api /api
-COPY --from=build /out/migrate /migrate
+# tzdata is needed for APP_TIMEZONE / POSTGRES_TIMEZONE (Asia/Jakarta);
+# distroless/static ships zoneinfo already, and the binary imports it via
+# the system database, so nothing else is required here.
+COPY --from=build /out/ /usr/local/bin/
 
 USER nonroot:nonroot
+ENV APP_ENV=production \
+    APP_PORT=8080
 EXPOSE 8080
 
-ENTRYPOINT ["/api"]
+HEALTHCHECK --interval=10s --timeout=5s --start-period=10s --retries=5 \
+    CMD ["/usr/local/bin/healthcheck"]
+
+ENTRYPOINT ["/usr/local/bin/api"]

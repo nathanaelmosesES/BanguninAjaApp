@@ -2,3 +2,8 @@ tmp
 .env
 .env.*
 *.md
+.git
+.gitignore
+.air.toml
+Dockerfile.*
+**/*_test.go
