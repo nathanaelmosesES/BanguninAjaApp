@@ -4,10 +4,10 @@ import (
 	"log/slog"
 	"os"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/migration"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/clock"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/config"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/database"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/migration"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/clock"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/config"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/database"
 )
 
 func main() {

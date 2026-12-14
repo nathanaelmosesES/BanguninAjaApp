@@ -8,7 +8,7 @@ import (
 	"github.com/decred/dcrd/dcrec/secp256k1/v4"
 	"github.com/decred/dcrd/dcrec/secp256k1/v4/ecdsa"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/ethereum"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/ethereum"
 )
 
 func TestEncodingMatchesTheEIP712SpecificationVector(t *testing.T) {

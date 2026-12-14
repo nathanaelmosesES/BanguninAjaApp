@@ -87,7 +87,7 @@ repositori data, dilengkapi bagian yang dikerjakan sejak itu.
 | Erick | Frontend ERP | Belum ada commit di repositori aplikasi maupun data |
 
 Sisa pekerjaan dilacak sebagai issue di milestone
-[AoL akhir](https://github.com/jojondrw/BanguninAjaApp/milestone/1) (#78 sampai
+AoL akhir (#78 sampai
 #85, lalu #98 sampai #102). Setiap anggota mengambil issue, mengerjakannya lewat
 branch dan PR sendiri, dan setiap PR ditinjau minimal satu anggota lain.
 

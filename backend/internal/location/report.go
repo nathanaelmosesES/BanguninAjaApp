@@ -9,8 +9,8 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/regulation"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/reporting/export"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/regulation"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/reporting/export"
 )
 
 const (

@@ -7,7 +7,7 @@ import (
 	"github.com/google/uuid"
 	"gorm.io/gorm"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/database"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/database"
 )
 
 const reportColumns = "report.id, report.name, report.type, report.scope, report.project_id, report.period_start, report.period_end, " +

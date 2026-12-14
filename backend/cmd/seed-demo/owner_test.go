@@ -9,9 +9,9 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/auth"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/access"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/databasetest"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/auth"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/access"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/databasetest"
 )
 
 var userRowColumns = []string{"id", "name", "email", "active", "created_at", "role_code", "role_name"}

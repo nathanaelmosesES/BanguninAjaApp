@@ -3,7 +3,7 @@ package main
 import (
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/sales"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/sales"
 )
 
 const (

@@ -6,7 +6,7 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/finance"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/finance"
 )
 
 const (

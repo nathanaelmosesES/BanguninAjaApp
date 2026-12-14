@@ -6,10 +6,10 @@ import (
 	"github.com/gin-gonic/gin"
 	"gorm.io/gorm"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/access"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/cookie"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/middleware"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/token"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/access"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/cookie"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/middleware"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/token"
 )
 
 const subjectCacheTTL = 30 * time.Second

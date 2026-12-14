@@ -10,7 +10,7 @@ import (
 	"github.com/golang-jwt/jwt/v5"
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/config"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/config"
 )
 
 const (

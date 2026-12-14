@@ -17,7 +17,7 @@ data. Model ini sama dengan yang disampaikan di presentasi progres.
 | Unsur Scrum | Penerapan di BanguninAja | Bukti |
 |---|---|---|
 | Pemilik produk | Derick menetapkan prioritas dan menerima hasil setiap sprint | Keputusan fitur P1 dan permintaan UI yang lebih lega menjadi #60 sampai #87 |
-| Product backlog | Tugas T1 sampai T19 dan G1 sampai G6 di `PROJECT_HANDOFF.md`; sejak 17 Oktober issue #78 sampai #85 di milestone [AoL akhir](https://github.com/jojondrw/BanguninAjaApp/milestone/1) | `PROJECT_HANDOFF.md`, GitHub Issues |
+| Product backlog | Tugas T1 sampai T19 dan G1 sampai G6 di `PROJECT_HANDOFF.md`; sejak 17 Oktober issue #78 sampai #85 di milestone AoL akhir | `PROJECT_HANDOFF.md`, GitHub Issues |
 | Sprint dan inkremen | Sprint satu sampai dua minggu (bagian 3). Setiap perubahan masuk ke `main` lewat pull request dan CI hijau, jadi `main` selalu bisa dijalankan | Sejak 2 Oktober semua perubahan lewat PR, kecuali satu pembaruan dokumen handoff hari itu; fase fondasi masih punya 14 commit langsung |
 | Sprint review | Presentasi progres dan demo aplikasi kepada dosen | Tujuh versi deck presentasi progres |
 | Definition of done | Test lulus di CI, dokumen ikut diperbarui, perubahan UI dicek di browser | Bagian 4 |
@@ -59,7 +59,7 @@ pertama kali dikerjakan dan di mana hasilnya disimpan.
 | Pengujian | `go test`, Vitest dan Testing Library, pytest, test integration ke PostGIS sungguhan, skrip system test, browser untuk acceptance | Empat level pengujian berjalan dengan alat yang sesuai bahasanya. Hasilnya dicatat di [laporan pengujian](../pengujian/laporan-hasil.md) |
 | Keamanan | `govulncheck`, `npm audit`, OWASP Top 10 sebagai daftar periksa | Kerentanan dependensi diperiksa otomatis di setiap PR sejak #74 |
 | Deployment | Dockerfile produksi, Vercel, Cloudflare Tunnel | Frontend di Vercel, API demo dari laptop lewat tunnel tanpa membuka port |
-| Manajemen proyek dan kolaborasi | GitHub Issues dengan milestone dan label prioritas, pull request, GitHub Actions, Gantt Mermaid | Sampai 17 Oktober tugas dilacak di `PROJECT_HANDOFF.md` dan terlihat sebagai PR beserta status CI-nya. Sejak itu sisa pekerjaan menjadi issue #78 sampai #85 di milestone [AoL akhir](https://github.com/jojondrw/BanguninAjaApp/milestone/1), dan PR yang menyelesaikannya menutup issue-nya secara otomatis |
+| Manajemen proyek dan kolaborasi | GitHub Issues dengan milestone dan label prioritas, pull request, GitHub Actions, Gantt Mermaid | Sampai 17 Oktober tugas dilacak di `PROJECT_HANDOFF.md` dan terlihat sebagai PR beserta status CI-nya. Sejak itu sisa pekerjaan menjadi issue #78 sampai #85 di milestone AoL akhir, dan PR yang menyelesaikannya menutup issue-nya secara otomatis |
 
 ## 3. Sprint
 
@@ -91,7 +91,7 @@ Bagian ini sengaja dicatat supaya bisa diperbaiki, bukan disembunyikan.
 | Kelemahan | Dampak | Perbaikan yang disarankan |
 |---|---|---|
 | Sebagian besar PR sejak 2 Oktober dibuat dan digabung oleh satu orang | Tinjauan kode oleh orang kedua hampir tidak ada | Setiap anggota memegang tugas lewat branch dan PR sendiri, dan setiap PR ditinjau minimal satu anggota lain |
-| Branch `main` belum dilindungi | Push langsung ke `main` masih mungkin | Pemilik repositori (`jojondrw`) mengaktifkan branch protection: wajib PR, wajib CI hijau, wajib satu persetujuan |
+| Branch `main` belum dilindungi | Push langsung ke `main` masih mungkin | Pemilik repositori (`nathanaelmosesES`) mengaktifkan branch protection: wajib PR, wajib CI hijau, wajib satu persetujuan |
 | Daily scrum dan retrospektif tidak tercatat | Kendala antar-anggota sulit ditelusuri, dan perbaikan proses tidak terdokumentasi | Catat ringkasan singkat di issue atau PR setiap akhir sprint |
 | Target 27 September terlewat | MVP terintegrasi baru tercapai 3 Oktober, enam hari dari target | Lihat analisis rencana dan realisasi di [jadwal](jadwal.md) |
 | Dokumen UML ditulis setelah sebagian besar kode jadi | Desain lebih banyak mendokumentasikan daripada memandu | Fitur P1 (sprint 3) sudah memakai urutan analisis, desain, implementasi |

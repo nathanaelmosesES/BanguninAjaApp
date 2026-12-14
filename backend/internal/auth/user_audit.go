@@ -7,8 +7,8 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/apperror"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/entity"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/apperror"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/entity"
 )
 
 const (

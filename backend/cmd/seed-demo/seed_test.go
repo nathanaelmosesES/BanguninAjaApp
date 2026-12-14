@@ -12,9 +12,9 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/project"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/sales"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/databasetest"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/project"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/sales"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/databasetest"
 )
 
 type fakeStore struct {

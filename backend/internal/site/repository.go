@@ -7,9 +7,9 @@ import (
 	"github.com/google/uuid"
 	"gorm.io/gorm"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/location"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/scoring"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/database"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/location"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/scoring"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/database"
 )
 
 // SavedRecord is what a single evaluation persists: the saved location plus the

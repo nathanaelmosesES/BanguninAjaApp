@@ -9,9 +9,9 @@ import (
 	"github.com/gin-gonic/gin"
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/access"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/config"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/token"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/access"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/config"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/token"
 )
 
 func TestAuthorizationLetsThePublicPayLinkThroughWithoutAToken(t *testing.T) {

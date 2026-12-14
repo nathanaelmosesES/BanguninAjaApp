@@ -4,7 +4,7 @@ import (
 	"encoding/hex"
 	"math/big"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/ethereum"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/ethereum"
 )
 
 const anchorSignature = "anchor(bytes32,uint32)"

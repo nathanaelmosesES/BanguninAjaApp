@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/config"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/config"
 )
 
 func xenditTestServer(t *testing.T, handler func(t *testing.T, request *http.Request, body map[string]any) (int, string)) *xenditGateway {

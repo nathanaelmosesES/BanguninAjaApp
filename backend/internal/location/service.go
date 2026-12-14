@@ -8,10 +8,10 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/apperror"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/database"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/geo"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/pagination"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/apperror"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/database"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/geo"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/pagination"
 )
 
 const (

@@ -4,11 +4,11 @@ import (
 	"github.com/gin-gonic/gin"
 	"gorm.io/gorm"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/news"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/regulation"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/config"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/middleware"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/token"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/news"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/regulation"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/config"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/middleware"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/token"
 )
 
 type Module struct {

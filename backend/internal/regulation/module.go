@@ -2,8 +2,8 @@ package regulation
 
 import (
 	"github.com/gin-gonic/gin"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/middleware"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/token"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/middleware"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/token"
 	"gorm.io/gorm"
 )
 

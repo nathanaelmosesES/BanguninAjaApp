@@ -13,11 +13,11 @@ import (
 	"github.com/google/uuid"
 	"gorm.io/gorm"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/migration"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/project"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/clock"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/config"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/database"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/migration"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/project"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/clock"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/config"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/database"
 )
 
 const testDatabaseSuffix = "_test"

@@ -12,9 +12,9 @@ import (
 	"github.com/decred/dcrd/dcrec/secp256k1/v4/ecdsa"
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/config"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/database"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/ethereum"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/config"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/database"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/ethereum"
 )
 
 type memoryRepository struct {

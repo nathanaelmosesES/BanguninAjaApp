@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/project"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/project"
 )
 
 func curveWith(actual int, planned float64, points ...project.CurvePointResponse) project.ProgressCurveResponse {

@@ -4,8 +4,8 @@ import (
 	"github.com/gin-gonic/gin"
 	"gorm.io/gorm"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/middleware"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/token"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/middleware"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/token"
 )
 
 type Module struct {

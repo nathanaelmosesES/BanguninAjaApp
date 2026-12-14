@@ -1,8 +1,8 @@
 package regulation
 
 import (
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/entity"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/geo"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/entity"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/geo"
 )
 
 type Regulation struct {

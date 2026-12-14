@@ -6,12 +6,12 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/apperror"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/cookie"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/httprequest"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/httpresponse"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/middleware"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/ratelimit"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/apperror"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/cookie"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/httprequest"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/httpresponse"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/middleware"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/ratelimit"
 )
 
 const (

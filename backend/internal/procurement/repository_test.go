@@ -12,9 +12,9 @@ import (
 	"github.com/google/uuid"
 	"github.com/jackc/pgx/v5/pgconn"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/apperror"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/databasetest"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/pagination"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/apperror"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/databasetest"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/pagination"
 )
 
 type receiptFixture struct {

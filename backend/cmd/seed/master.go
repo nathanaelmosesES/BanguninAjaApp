@@ -6,7 +6,7 @@ import (
 	"github.com/google/uuid"
 	"gorm.io/gorm"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/master"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/master"
 )
 
 type hierarchyRecord func(row map[string]string, parentID *uuid.UUID) any

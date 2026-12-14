@@ -5,8 +5,8 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/duedate"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/pagination"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/duedate"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/pagination"
 )
 
 type InvoiceRequest struct {

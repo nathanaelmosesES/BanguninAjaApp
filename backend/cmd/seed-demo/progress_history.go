@@ -10,7 +10,7 @@ import (
 	"gorm.io/gorm"
 	"gorm.io/gorm/clause"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/project"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/project"
 )
 
 type progressRecorder interface {

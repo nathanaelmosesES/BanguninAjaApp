@@ -3,7 +3,7 @@ package main
 import (
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/billing"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/billing"
 )
 
 type paymentSeed struct {

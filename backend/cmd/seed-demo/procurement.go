@@ -7,8 +7,8 @@ import (
 	"github.com/google/uuid"
 	"gorm.io/gorm"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/inventory"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/procurement"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/inventory"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/procurement"
 )
 
 const (

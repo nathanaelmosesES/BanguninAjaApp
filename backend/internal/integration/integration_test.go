@@ -10,18 +10,18 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/auth"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/billing"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/master"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/migration"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/procurement"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/project"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/regulation"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/apperror"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/config"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/database"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/geo"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/token"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/auth"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/billing"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/master"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/migration"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/procurement"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/project"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/regulation"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/apperror"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/config"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/database"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/geo"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/token"
 )
 
 func newUnit(t *testing.T) uuid.UUID {

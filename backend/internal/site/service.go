@@ -9,12 +9,12 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/location"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/news"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/regulation"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/apperror"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/database"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/geo"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/location"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/news"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/regulation"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/apperror"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/database"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/geo"
 )
 
 // Error envelope per the T1 contract §2.4.

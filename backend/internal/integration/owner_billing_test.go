@@ -6,9 +6,9 @@ import (
 	"context"
 	"testing"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/billing"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/project"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/sales"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/billing"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/project"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/sales"
 )
 
 func TestOwnerTermBecomesAReceivableWhosePaymentIsCashIn(t *testing.T) {

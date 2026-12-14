@@ -5,7 +5,7 @@ import (
 	"math"
 	"strings"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/sales"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/sales"
 )
 
 type kindTemplate struct {

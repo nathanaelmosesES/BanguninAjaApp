@@ -11,7 +11,7 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/ethereum"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/ethereum"
 )
 
 const (

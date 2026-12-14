@@ -8,9 +8,9 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/news"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/regulation"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/scoring"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/news"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/regulation"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/scoring"
 )
 
 type fakeRepository struct {

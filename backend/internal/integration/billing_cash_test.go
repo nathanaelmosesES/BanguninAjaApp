@@ -9,10 +9,10 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/billing"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/finance"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/master"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/project"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/billing"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/finance"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/master"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/project"
 )
 
 func ensureAccount(t *testing.T, code, name, kind string) uuid.UUID {

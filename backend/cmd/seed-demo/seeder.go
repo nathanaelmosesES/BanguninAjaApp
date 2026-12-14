@@ -9,16 +9,16 @@ import (
 	"github.com/google/uuid"
 	"gorm.io/gorm"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/asset"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/billing"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/finance"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/hr"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/inventory"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/location"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/procurement"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/project"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/sales"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/site"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/asset"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/billing"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/finance"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/hr"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/inventory"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/location"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/procurement"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/project"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/sales"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/site"
 )
 
 const (

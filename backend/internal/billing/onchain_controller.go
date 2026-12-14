@@ -8,11 +8,11 @@ import (
 	"github.com/gin-gonic/gin"
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/apperror"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/httprequest"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/httpresponse"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/pagination"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/ratelimit"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/apperror"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/httprequest"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/httpresponse"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/pagination"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/ratelimit"
 )
 
 var errTooManyAttempts = apperror.New(http.StatusTooManyRequests, "too_many_requests", "Terlalu banyak percobaan. Tunggu sebentar lalu coba lagi")

@@ -7,7 +7,7 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/access"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/access"
 )
 
 func changeRequest(value int64, days int) ContractChangeRequest {

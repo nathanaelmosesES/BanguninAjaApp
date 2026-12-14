@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/databasetest"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/databasetest"
 )
 
 func TestSummarizeProjectsAggregatesInDatabase(t *testing.T) {

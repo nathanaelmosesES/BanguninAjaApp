@@ -13,11 +13,11 @@ import (
 	"github.com/google/uuid"
 	"gorm.io/gorm"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/location"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/news"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/regulation"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/config"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/site"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/location"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/news"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/regulation"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/config"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/site"
 )
 
 var errScoreServiceMissing = errors.New("score service url is empty")

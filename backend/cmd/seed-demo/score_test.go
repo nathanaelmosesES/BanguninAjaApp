@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/config"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/site"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/config"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/site"
 )
 
 func scoringServer(t *testing.T, status int) *httptest.Server {

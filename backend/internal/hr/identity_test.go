@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/pagination"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/pagination"
 )
 
 type employeeListRepository struct {

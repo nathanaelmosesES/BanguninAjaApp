@@ -9,7 +9,7 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/databasetest"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/databasetest"
 )
 
 func pickResult(id uuid.UUID, name string, score int64, at time.Time) databasetest.Result {

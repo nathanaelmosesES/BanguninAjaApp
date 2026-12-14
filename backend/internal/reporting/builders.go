@@ -7,9 +7,9 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/reporting/export"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/duedate"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/privacy"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/reporting/export"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/duedate"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/privacy"
 )
 
 const (

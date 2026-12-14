@@ -7,7 +7,7 @@ import (
 	"gorm.io/gorm"
 	"gorm.io/gorm/clause"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/scoring"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/scoring"
 )
 
 const fullWeight = 100

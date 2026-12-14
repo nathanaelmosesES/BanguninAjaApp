@@ -3,7 +3,7 @@ package main
 import (
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/asset"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/asset"
 )
 
 type assetSeed struct {

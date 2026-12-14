@@ -5,7 +5,7 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/auth"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/auth"
 )
 
 func seedRoles(tx *gorm.DB) error {

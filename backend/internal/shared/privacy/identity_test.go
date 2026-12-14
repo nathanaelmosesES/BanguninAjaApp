@@ -6,7 +6,7 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/access"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/access"
 )
 
 func TestMaskIdentityKeepsOnlyTheLastFourCharacters(t *testing.T) {

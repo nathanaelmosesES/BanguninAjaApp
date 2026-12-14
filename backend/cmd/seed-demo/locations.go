@@ -5,8 +5,8 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/location"
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/site"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/location"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/site"
 )
 
 const (

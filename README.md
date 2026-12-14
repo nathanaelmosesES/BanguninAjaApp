@@ -1,6 +1,6 @@
 # BanguninAja
 
-[![CI](https://github.com/jojondrw/BanguninAjaApp/actions/workflows/ci.yml/badge.svg)](https://github.com/jojondrw/BanguninAjaApp/actions/workflows/ci.yml)
+[![CI](https://github.com/nathanaelmosesES/BanguninAjaApp/actions/workflows/ci.yml/badge.svg)](https://github.com/nathanaelmosesES/BanguninAjaApp/actions/workflows/ci.yml)
 
 Sistem pendukung keputusan pemilihan lokasi bangunan, digabung dengan modul ERP
 untuk mengelola proyek yang sudah berjalan.
@@ -23,7 +23,7 @@ laptop pemegang demo menyala, karena `/api` diteruskan lewat tunnel ke laptop it
 
 | Apa | Dari mana |
 |---|---|
-| Akses repo `jojondrw/BanguninAjaApp` | Diundang sebagai collaborator di GitHub |
+| Akses repo `nathanaelmosesES/BanguninAjaApp` | Diundang sebagai collaborator di GitHub |
 | Docker Desktop dan Node.js | Pasang sendiri |
 | `.env` | Salin dari `.env.example` (langkah di bawah). `JWT_ACCESS_SECRET`, `POSTGRES_PASSWORD`, dan `DEMO_USER_PASSWORD` dibuat sendiri |
 | `scoring-bundle.zip` (239 MB) | Google Drive tim "AOL SWE", untuk analisis lokasi |

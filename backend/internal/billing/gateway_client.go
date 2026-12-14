@@ -16,7 +16,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/jojondrw/BanguninAjaApp/backend/internal/shared/config"
+	"github.com/nathanaelmosesES/BanguninAjaApp/backend/internal/shared/config"
 )
 
 const (
